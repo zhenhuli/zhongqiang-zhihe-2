@@ -1,36 +1,60 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
+# 根目录依赖
 /node_modules
 /.pnp
 .pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
 
-# testing
+# 前端目录
+/client/node_modules
+/client/.next
+/client/out
+/client/.env*.local
+/client/next-env.d.ts
+
+# 后端目录
+/server/node_modules
+/server/dist
+/server/.env
+/server/.env.local
+/server/tsconfig.tsbuildinfo
+
+# 测试
 /coverage
 
-# next.js
-/.next/
-/out/
-
-# production
+# 生产构建
 /build
+/dist
 
-# misc
+# 杂项
 .DS_Store
 *.pem
+*.log
 
-# debug
+# 调试日志
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# local env files
-.env*.local
+# 本地环境文件
 .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# vercel
+# Vercel
 .vercel
 
-# typescript
+# TypeScript
 *.tsbuildinfo
-next-env.d.ts
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~

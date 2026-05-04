@@ -1,0 +1,28 @@
+{
+  "name": "survey-app",
+  "version": "1.0.0",
+  "description": "在线问卷工具 - 轻量级问卷创建与填写平台",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build:all": "cd server && npm run build && cd ../client && npm run build",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "start:server": "cd server && npm start",
+    "start:client": "cd client && npm start",
+    "init:db": "cd server && npx ts-node src/config/initDatabase.ts",
+    "lint:server": "cd server && npx tsc --noEmit",
+    "lint:client": "cd client && npm run lint"
+  },
+  "keywords": [
+    "survey",
+    "questionnaire",
+    "nextjs",
+    "express",
+    "mysql"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
