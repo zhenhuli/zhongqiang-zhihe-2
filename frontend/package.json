@@ -1,0 +1,28 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "在线课程选课抢课系统前端",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "keywords": [
+    "course",
+    "selection",
+    "nuxt"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nuxt/ui": "^4.7.1",
+    "nuxt": "^4.4.4"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.105"
+  }
+}

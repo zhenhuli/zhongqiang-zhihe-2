@@ -1,0 +1,24 @@
+{
+  "enrollments": {
+    "sdfs": [
+      1,
+      2,
+      4,
+      3
+    ]
+  },
+  "courseEnrollments": {
+    "1": [
+      "sdfs"
+    ],
+    "2": [
+      "sdfs"
+    ],
+    "3": [
+      "sdfs"
+    ],
+    "4": [
+      "sdfs"
+    ]
+  }
+}
